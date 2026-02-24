@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Aparna V Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+
+}
+
+/* BACKGROUND PARTICLES */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+background:
+
+radial-gradient(circle,#00f2fe22 2px,transparent 3px);
+
+background-size:60px 60px;
+
+animation:movebg 20s linear infinite;
+
+z-index:-1;
+
+}
+
+@keyframes movebg{
+
+from{background-position:0 0;}
+
+to{background-position:300px 300px;}
+
+}
+
+/* NAVBAR */
+
+nav{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:20px 10%;
+
+background:#020617;
+
+position:sticky;
+
+top:0;
+
+}
+
+nav h2{
+
+color:#00f2fe;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:90vh;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+justify-content:center;
+
+text-align:center;
+
+}
+
+/* PROFILE PHOTO */
+
+.profile{
+
+width:170px;
+
+height:170px;
+
+border-radius:50%;
+
+overflow:hidden;
+
+box-shadow:
+
+0 0 40px #00f2fe;
+
+animation:glow 3s infinite alternate;
+
+}
+
+.profile img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+@keyframes glow{
+
+from{
+
+box-shadow:0 0 20px #00f2fe;
+
+}
+
+to{
+
+box-shadow:0 0 60px #00f2fe;
+
+}
+
+}
+
+/* TYPING TEXT */
+
+.typing{
+
+font-size:48px;
+
+margin-top:20px;
+
+}
+
+.typing span{
+
+color:#00f2fe;
+
+}
+
+/* BUTTON */
+
+.btn{
+
+margin-top:20px;
+
+padding:12px 25px;
+
+border-radius:30px;
+
+background:#00f2fe;
+
+color:black;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+transform:scale(1.1);
+
+}
+
+/* SECTION */
+
+section{
+
+padding:80px 10%;
+
+}
+
+.title{
+
+color:#00f2fe;
+
+margin-bottom:30px;
+
+}
+
+/* SKILLS */
+
+.skills{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+}
+
+.skill{
+
+background:#1e293b;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:15px;
+
+transition:.4s;
+
+}
+
+.skill:hover{
+
+transform:
+
+rotateY(15deg)
+
+scale(1.05);
+
+background:#00f2fe33;
+
+}
+
+/* PROJECT */
+
+.projects{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:25px;
+
+}
+
+.project{
+
+background:#1e293b;
+
+border-radius:15px;
+
+overflow:hidden;
+
+transition:.5s;
+
+}
+
+.project:hover{
+
+transform:
+
+translateY(-10px)
+
+scale(1.04);
+
+}
+
+.project img{
+
+width:100%;
+
+height:200px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.project:hover img{
+
+transform:scale(1.1);
+
+}
+
+.project div{
+
+padding:20px;
+
+}
+
+/* CERTIFICATE */
+
+.cert{
+
+background:#1e293b;
+
+padding:20px;
+
+border-radius:12px;
+
+margin-bottom:15px;
+
+}
+
+/* CONTACT */
+
+.contact a{
+
+display:block;
+
+margin-top:10px;
+
+color:#00f2fe;
+
+}
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+background:#020617;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Aparna V</h2>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="profile">
+
+<img src="https://i.pravatar.cc/300">
+
+</div>
+
+<h1 class="typing">
+
+Hello I'm <span id="type"></span>
+
+</h1>
+
+<p>
+
+CSE Student | AI ML Enthusiast | Data Analyst
+
+</p>
+
+<a href="#contact" class="btn">
+
+Contact Me
+
+</a>
+
+</div>
+
+<!-- SKILLS -->
+
+<section>
+
+<h2 class="title">
+
+Skills
+
+</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+
+<div class="skill">SQL</div>
+
+<div class="skill">Machine Learning</div>
+
+<div class="skill">Cryptography</div>
+
+<div class="skill">HTML CSS JS</div>
+
+<div class="skill">Power BI</div>
+
+</div>
+
+</section>
+
+<!-- PROJECT -->
+
+<section>
+
+<h2 class="title">
+
+Projects
+
+</h2>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30">
+
+<div>
+
+<h3>Dairy Farm Management</h3>
+
+<p>Farm automation and monitoring system.</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3">
+
+<div>
+
+<h3>Cryptography</h3>
+
+<p>Encryption and secure data transfer system.</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c">
+
+<div>
+
+<h3>Job Fraud Detection</h3>
+
+<p>Deep learning fraud detection model.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATE -->
+
+<section>
+
+<h2 class="title">
+
+Certificates
+
+</h2>
+
+<div class="cert">
+
+Advanced Web Design Certification
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2 class="title">
+
+Contact
+
+</h2>
+
+<p>Email : aparnavappu1@gmail.com</p>
+
+<p>Phone : 9148395759</p>
+
+<a href="https://linkedin.com" target="_blank">
+
+LinkedIn Profile
+
+</a>
+
+<a href="resume.pdf" download class="btn">
+
+Download Resume
+
+</a>
+
+</section>
+
+<footer>
+
+© 2026 Aparna Portfolio
+
+</footer>
+
+<script>
+
+/* TYPING ANIMATION */
+
+const text="Aparna V";
+
+let i=0;
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("type")
+
+.innerHTML+=text.charAt(i);
+
+i++;
+
+setTimeout(typing,150);
+
+}
+
+}
+
+typing();
+
+</script>
+
+</body>
+
+</html>
